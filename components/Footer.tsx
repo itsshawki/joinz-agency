@@ -65,7 +65,7 @@ export default function Footer() {
                 </svg>
               </a>
               <a
-                href="https://wa.me/201020366187"
+                href="https://wa.me/201070406030"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-on-surface-variant/50 hover:text-primary transition-all duration-300 hover:-translate-y-1"
